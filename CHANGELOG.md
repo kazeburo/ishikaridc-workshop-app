@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.5](https://github.com/kazeburo/ishikaridc-workshop-app/compare/v0.0.4...v0.0.5) - 2026-12-31
+
+- ci: bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/kazeburo/ishikaridc-workshop-app/pull/11
+
 ## [v0.0.4](https://github.com/kazeburo/ishikaridc-workshop-app/compare/v0.0.3...v0.0.4) - 2026-11-21
 
 - feat: add stained glass mode and enhance server health monitoring UI by @kazeburo in https://github.com/kazeburo/ishikaridc-workshop-app/pull/8
